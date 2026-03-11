@@ -1,0 +1,16 @@
+ID,Age,Offence,Bailable,Detention,Prior_Record
+P001,24,Theft,Yes,4 months,No
+P002,35,Assault,No,2 years,Yes
+P003,29,Fraud,Yes,3 months,No
+P004,41,Drug Offence,No,3 years,Yes
+P005,22,Property Crime,Yes,5 months,No
+P006,33,Theft,Yes,2 months,No
+P007,47,Violent Crime,No,4 years,Yes
+P008,26,Fraud,Yes,6 months,No
+P009,31,Theft,Yes,8 months,No
+P010,38,Assault,No,1 year,Yes
+P011,28,Property Crime,Yes,3 months,No
+P012,45,Drug Offence,No,5 years,Yes
+P013,23,Theft,Yes,4 months,No
+P014,36,Fraud,Yes,7 months,No
+P015,30,Assault,No,2 years,Yes
